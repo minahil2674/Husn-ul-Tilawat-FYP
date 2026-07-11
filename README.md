@@ -1,51 +1,54 @@
-﻿# 🕌 Husn-ul-Tilawat – AI-Powered Tajweed Learning Platform
+# 🕌 Husn-ul-Tilawat
 
-> An AI-powered web application that helps users improve Quran recitation by analyzing pronunciation and providing Tajweed-based feedback.
+<div align="center">
 
-![License](https://img.shields.io/badge/License-MIT-green)
-![React](https://img.shields.io/badge/React-19-blue)
-![Node.js](https://img.shields.io/badge/Node.js-Express-green)
-![MongoDB](https://img.shields.io/badge/Database-MongoDB-brightgreen)
-![Python](https://img.shields.io/badge/Python-AI-yellow)
-![Status](https://img.shields.io/badge/Status-Completed-success)
+### AI-Powered Tajweed Learning Platform
 
----
+Helping Quran learners improve pronunciation through Artificial Intelligence, personalized Tajweed feedback, and interactive learning.
 
-# 📖 Overview
+![React](https://img.shields.io/badge/React-Frontend-61DAFB?logo=react)
+![Node.js](https://img.shields.io/badge/Node.js-Backend-339933?logo=node.js)
+![MongoDB](https://img.shields.io/badge/MongoDB-Database-47A248?logo=mongodb)
+![Python](https://img.shields.io/badge/Python-AI-3776AB?logo=python)
+![License](https://img.shields.io/badge/License-Educational-blue)
 
-**Husn-ul-Tilawat** is an AI-powered web platform developed as a **Final Year Project (FYP)** to help learners improve their Quran recitation according to Tajweed rules.
-
-The platform enables users to record or upload Quran recitations, analyzes the pronunciation using AI, detects Tajweed mistakes, and provides personalized feedback. It combines modern web technologies with Artificial Intelligence to create an interactive and accessible learning experience.
+</div>
 
 ---
 
-# ✨ Key Features
+## 📖 Overview
+
+**Husn-ul-Tilawat** is an AI-powered web application developed as a **Final Year Project (FYP)**. The platform assists Quran learners in improving their recitation by providing AI-based pronunciation analysis, Tajweed feedback, interactive lessons, progress tracking, and quizzes.
+
+The objective is to combine modern web technologies with Artificial Intelligence to create an engaging and effective learning experience for students of the Quran.
+
+---
+
+# ✨ Features
 
 - 🔐 Secure User Authentication
-- 👤 User Registration & Login
-- 🎤 Record Quran Recitation
-- 📂 Upload Audio Files
-- 🤖 AI-Based Tajweed Analysis
-- 📊 Personalized Pronunciation Feedback
-- 📈 User Progress Tracking
-- 📚 Interactive Learning Modules
-- 📝 Tajweed Quizzes
+- 🤖 AI-Based Pronunciation Analysis
+- 💬 Personalized Tajweed Feedback
+- 📚 Interactive Lessons
+- 📖 Arabic Grammar Learning
+- 📊 Progress Tracking
+- 📝 Quizzes & Assessments
 - 👨‍💼 Admin Dashboard
-- ☁️ Cloudinary Integration for Media Storage
-- 📱 Responsive User Interface
+- ☁️ Cloudinary Integration
+- 📱 Fully Responsive Design
 
 ---
 
-# 🛠️ Technology Stack
+# 🛠️ Tech Stack
 
-## Frontend
+### Frontend
 
 - React.js
 - Tailwind CSS
 - React Router
 - Axios
 
-## Backend
+### Backend
 
 - Node.js
 - Express.js
@@ -54,50 +57,46 @@ The platform enables users to record or upload Quran recitations, analyzes the p
 - JWT Authentication
 - Bcrypt
 
-## AI Module
+### AI Module
 
 - Python
 - Speech Processing
 - Machine Learning
 
-## Other Tools
+### Tools
 
 - Git & GitHub
-- Postman
 - VS Code
+- Postman
 - Cloudinary
 
 ---
 
 # 📂 Project Structure
 
-```
-Husn-ul-Tilawat-FYP
+```text
+HUSNUL-TILAWAT
 │
+├── assets/
 ├── backend/
-│
 ├── frontend/
-│
 ├── python-ai/
-│
 ├── README.md
-│
 ├── .gitignore
-│
 └── VIVA_PREPARATION.md
 ```
 
 ---
 
-# 🚀 Installation
+# 🚀 Getting Started
 
-## 1. Clone the Repository
+## Clone the Repository
 
 ```bash
 git clone https://github.com/minahil2674/Husn-ul-Tilawat-FYP.git
 ```
 
-## 2. Navigate to the Project
+## Navigate to the Project
 
 ```bash
 cd Husn-ul-Tilawat-FYP
@@ -105,7 +104,7 @@ cd Husn-ul-Tilawat-FYP
 
 ---
 
-# Backend Setup
+## Backend
 
 ```bash
 cd backend
@@ -115,7 +114,7 @@ npm start
 
 ---
 
-# Frontend Setup
+## Frontend
 
 ```bash
 cd frontend
@@ -125,7 +124,7 @@ npm run dev
 
 ---
 
-# Python AI Setup
+## Python AI Module
 
 ```bash
 cd python-ai
@@ -136,7 +135,7 @@ pip install -r requirements.txt
 
 # 🔐 Environment Variables
 
-Create a `.env` file inside the **backend** folder and add the following variables:
+Create a `.env` file inside the `backend` folder.
 
 ```env
 PORT=
@@ -152,76 +151,83 @@ CLOUDINARY_API_KEY=
 CLOUDINARY_API_SECRET=
 ```
 
-> **Important:** Never upload your `.env` file or any API keys to GitHub.
+> **Note:** Never upload your `.env` file or API keys to GitHub.
 
 ---
 
-# 📸 Screenshots
+# 📸 Application Screenshots
 
-Create an `assets` folder and add screenshots of your application.
+## 🔐 Login
 
-Example:
-
-```
-assets/
-│
-├── home.png
-├── login.png
-├── dashboard.png
-├── recitation.png
-├── feedback.png
-└── quiz.png
-```
-
-Then display them like this:
-
-## Home Page
-
-![Home](assets/home.png)
+![Login](assets/login.png)
 
 ---
 
-## Dashboard
+## 📊 Dashboard
 
 ![Dashboard](assets/dashboard.png)
 
 ---
 
-## AI Feedback
+## 🤖 AI Pronunciation Analysis
+
+![AI Pronunciation](assets/ai-pronunciation.png)
+
+---
+
+## 💬 AI Feedback
 
 ![Feedback](assets/feedback.png)
 
 ---
 
-## Quiz Module
+## 📚 Interactive Lessons
 
-![Quiz](assets/quiz.png)
+![Lessons](assets/lessons.png)
+
+---
+
+## 📖 Arabic Grammar
+
+![Arabic Grammar](assets/arabic-grammar.png)
+
+---
+
+## 📈 Progress Tracking
+
+![Progress](assets/progress.png)
+
+---
+
+## 📝 Quizzes
+
+![Quizzes](assets/quizzes.png)
 
 ---
 
 # 🎯 Objectives
 
-- Improve Quran recitation through AI assistance.
-- Detect pronunciation mistakes based on Tajweed rules.
+- Improve Quran recitation using Artificial Intelligence.
+- Detect pronunciation mistakes according to Tajweed rules.
 - Provide personalized corrective feedback.
-- Track learner progress over time.
-- Make Tajweed learning interactive and accessible.
+- Make Tajweed learning interactive and engaging.
+- Track user performance and learning progress.
 
 ---
 
-# 📌 Future Enhancements
+# 🔮 Future Improvements
 
 - 📱 Mobile Application
 - 🌍 Multi-language Support
 - 🎙️ Live Pronunciation Scoring
-- 📊 Advanced Analytics Dashboard
+- 📊 Advanced Learning Analytics
 - 🏆 Gamification & Achievements
-- 🤖 More Accurate AI Models
+- 🤖 Enhanced AI Models
 - ☁️ Cloud Deployment
 
 ---
 
-# 🤝 Contributors
+# 👥 Contributors
 
 - **Minahil Shafiq**
 - **Mariyam Riaz**
@@ -232,11 +238,11 @@ Final Year BS Computer Science Students
 
 # 📄 License
 
-This project is licensed under the MIT License.
+This project was developed for educational and research purposes as a Final Year Project.
 
 ---
 
-# ⭐ Support
+# ⭐ Show Your Support
 
 If you found this project helpful, please consider giving it a **⭐ Star** on GitHub.
 
@@ -250,6 +256,10 @@ GitHub: https://github.com/minahil2674
 
 ---
 
+<div align="center">
+
 ## Thank You ❤️
 
-Thank you for visiting this repository. Feedback and suggestions are always welcome!
+Thank you for visiting the **Husn-ul-Tilawat** repository.
+
+</div>
