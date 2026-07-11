@@ -16,9 +16,9 @@
 
 # python-ai
 python-ai/venv/
+python-ai/.venv/
 python-ai/__pycache__/
-python-ai/*.pyc
-~/.cache/huggingface/
+python-ai/*.py[cod]
 
 # OS
 .DS_Store
@@ -26,4 +26,3 @@ Thumbs.db
 
 # unrelated legacy folder in workspace
 backend/Real Time Intelligent Dashboard in Health Care/
-
